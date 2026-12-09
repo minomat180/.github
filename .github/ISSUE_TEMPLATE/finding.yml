@@ -1,0 +1,65 @@
+name: Finding
+description: Something is wrong or misleading (from a review, a test, or from using it)
+type: Bug
+body:
+  - type: textarea
+    id: what-is-wrong
+    attributes:
+      label: What is wrong
+      description: What it shows or does, and what is actually true. Two to five sentences.
+    validations:
+      required: true
+  - type: textarea
+    id: where
+    attributes:
+      label: Where
+      description: File and line, page path, or command.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence
+      description: Concrete cases, numbers, how to see it.
+    validations:
+      required: true
+  - type: textarea
+    id: impact
+    attributes:
+      label: Impact
+      description: Who is affected and how badly.
+    validations:
+      required: true
+  - type: dropdown
+    id: priority
+    attributes:
+      label: Priority
+      description: A maintainer sets the matching label (P0-critical, P1-high, P2-medium or P3-low).
+      options:
+        - "P0 critical: data loss, a security hole, or the thing is down"
+        - "P1 high: silently wrong or unusable in something in use"
+        - "P2 medium: real defect or clearly valuable change, no silent harm"
+        - "P3 low: cosmetic, rare, or nice to have"
+    validations:
+      required: true
+  - type: textarea
+    id: proposed-fix
+    attributes:
+      label: Proposed fix
+      description: Optional. The approach, not a patch. Name alternatives if there is a real choice.
+    validations:
+      required: false
+  - type: textarea
+    id: done-when
+    attributes:
+      label: Done when
+      description: Checkable outcomes, one per line.
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Source
+      description: Optional. Who or what found it.
+    validations:
+      required: false
