@@ -1,0 +1,58 @@
+name: Feature
+description: A new capability or a clearly valuable change
+type: Feature
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: Who needs what, and why what exists today is not enough.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposal
+      description: What to build, concretely. What data or code already exists for it.
+    validations:
+      required: true
+  - type: textarea
+    id: done-when
+    attributes:
+      label: Done when
+      description: Checkable outcomes, one per line.
+    validations:
+      required: true
+  - type: textarea
+    id: out-of-scope
+    attributes:
+      label: Out of scope
+      description: Optional.
+    validations:
+      required: false
+  - type: textarea
+    id: decision-needed
+    attributes:
+      label: Decision needed
+      description: Only if the owner must decide something before work starts. The exact question.
+    validations:
+      required: false
+  - type: dropdown
+    id: priority
+    attributes:
+      label: Priority
+      description: A maintainer sets the matching label (P0-critical, P1-high, P2-medium or P3-low).
+      options:
+        - "P0 critical: data loss, a security hole, or the thing is down"
+        - "P1 high: silently wrong or unusable in something in use"
+        - "P2 medium: real defect or clearly valuable change, no silent harm"
+        - "P3 low: cosmetic, rare, or nice to have"
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Source
+      description: Optional. Who or what asked for it.
+    validations:
+      required: false

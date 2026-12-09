@@ -1,0 +1,33 @@
+name: Tracking issue
+description: A parent issue that groups related issues
+type: Task
+labels: ["tracking"]
+body:
+  - type: textarea
+    id: goal
+    attributes:
+      label: Goal
+      description: One paragraph. What is true when every sub-issue is closed.
+    validations:
+      required: true
+  - type: textarea
+    id: why-now
+    attributes:
+      label: Why now
+      description: Optional. The evidence in two or three sentences.
+    validations:
+      required: false
+  - type: textarea
+    id: order
+    attributes:
+      label: Order
+      description: Optional. The order of the sub-issues and what can run in parallel.
+    validations:
+      required: false
+  - type: input
+    id: source
+    attributes:
+      label: Source
+      description: Optional. Who or what started it.
+    validations:
+      required: false
